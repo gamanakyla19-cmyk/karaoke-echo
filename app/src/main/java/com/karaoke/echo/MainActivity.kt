@@ -13,6 +13,12 @@ class MainActivity : Activity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+if (android.os.Build.VERSION.SDK_INT >= 23) {
+    requestPermissions(
+        arrayOf(android.Manifest.permission.RECORD_AUDIO),
+        100
+    )
+}
 
         val layout = LinearLayout(this)
         layout.orientation = LinearLayout.VERTICAL
