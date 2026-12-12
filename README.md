@@ -1,2 +1,2 @@
 # karaoke-echo
-A karaoke echo android app
+A karaokeechoa ndroid app
